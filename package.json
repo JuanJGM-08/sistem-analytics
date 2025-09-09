@@ -1,0 +1,16 @@
+{
+  "name": "system-analitics",
+  "version": "1.0.0",
+  "description": "Sistema de análisis con módulos de logging, CLI y monitorización",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "registro": "node src/register.js",
+    "cli": "node src/cli.js",
+    "monitor": "node src/monitor.js"
+  },
+  "keywords": ["cli", "monitor", "logging", "system"],
+  "author": "Tu nombre",
+  "license": "ISC",
+  "type": "commonjs"
+}
